@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="../Libraries/Font_Awesome/css/all.min.css" />
+
+    <!--=============== SWIPER CSS ===============-->
+    <link rel="stylesheet" href="..//Libraries/swiper-10.2.0/package/swiper-bundle.min.css" />
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="../Css/detailsCss.css" />
+    <link rel="stylesheet" href="../Css/ShopCss.css" />
+    <link rel="stylesheet" href="../Css/Style.css" />
+    <link rel="stylesheet" href="../Css/CartCss.css" />
+
+    <title>BOOK STORE - QUẬN 12</title>
+  </head>
+  <body>
+    <!--=============== HEADER ===============-->
+    <header class="header">
+        <div class="header__top">
+            <div class="header__container container">
+                <div class="header__contact">
+                    <span>(+84) - 123 456 789</span>
+
+                    <span>Mua hàng chính hãng đến ngay BOOK STORE</span>
+                </div>
+                   <p class="header__alert-news">
+                    Super value - Save more with coupons
+                   </p>
+                   
+                   <a href="../Templates/Log-in_Sign-up.html" class="header__top-action">
+                        Log In / Sign Up
+                   </a>
+            </div>
+        </div>
+
+        <nav class="nav container">
+            <a href="../index.html" class="nav__logo">
+                <img src="../Media/img/Logo/logo.png" alt="" class="nav__logo-img">
+
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="../index.html" class="nav__link ">Home</a>
+                        </li>
+
+                        <li class="nav__item">
+                            <a href="../Templates/Shop.html" class="nav__link">Shop</a>
+                        </li>
+
+                        <li class="nav__item">
+                            <a href="../Templates/Accounts.html" class="nav__link">My Account</a>
+                        </li>
+
+                        <li class="nav__item">
+                            <a href="../Templates/Compare.html" class="nav__link">Compare</a>
+                        </li>
+
+                        <li class="nav__item">
+                            <a href="../Templates/Log-in_Sign-up.html" class="nav__link">Login</a>
+                        </li>
+                    </ul>
+                    
+                    <div class="header__search">
+                        <input type="text" placeholder="Search for..." class="form__input">
+                        <button class="search__btn">
+                            <img src="../Media/img/search.png" alt="">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="header__user-actions">
+                    <a href="../Templates/wishlist.html" class="header__action-btn">
+                        <img src="../Media/img/icon-heart.svg" alt="">
+                        <span class="count">3</span>
+                    </a>
+
+                    <a href="../Templates/Shopcart.html" class="header__action-btn">
+                        <img src="../Media/img/icon-cart.svg" alt="">
+                        <span class="count">3</span>
+                    </a>
+                </div>
+            </a>
+        </nav>
+
+    </header>
+
+    <!--=============== MAIN ===============-->
+    <main class="main">
+      <!--=============== BREADCRUMB ===============-->
+      <section class="breadcrumb">
+        <ul class="breadcrumb__list flex container">
+            <li><a href="../index.html" class="breadcrumb__link">Home</a></li>
+            <li><spna class="breadcrumb__link">></spna></li>
+            <li><spna class="breadcrumb__link">Shop</spna></li>
+            <li><spna class="breadcrumb__link">></spna></li>
+            <li><spna class="breadcrumb__link">Cart</spna></li>
+        </ul>
+      </section>
+
+      <!--=============== CART ===============-->
+      <section class="cart section--lg container">
+        <div class="table__container">
+            <table class="table">
+                <tr>
+                    <th>Ảnh</th>
+                    <th>Tên</th>
+                    <th>Giá</th>
+                    <th>Số Lượng</th>
+                    <th>Thành Tiền</th>
+                    <th>Remove</th>
+                </tr>
+
+                <tr>
+                    <td><img src="../Media/img/Product/anh-2-1.jpg" alt="" class="table__img"></td>
+                    <td><h3 class="table__title">Bạch tuyết tóc đỏ</h3></td>
+                    <td><span class="table__price">100.000Đ</span></td>
+                    <td><input type="number" value="1" class="quantity"></td>
+                    <td><span class="table__subtotal">100.000Đ</span></td>
+                    <td><i class="fa-solid fa-trash table__trash"></i></td>
+                </tr>
+
+                <tr>
+                    <td><img src="../Media/img/Product/anh-4-1.jpg" alt="" class="table__img"></td>
+                    <td><h3 class="table__title">Nhiệm Vụ Tối Thượng</h3></td>
+                    <td><span class="table__price">100.000Đ</span></td>
+                    <td><input type="number" value="1" class="quantity"></td>
+                    <td><span class="table__subtotal">100.000Đ</span></td>
+                    <td><i class="fa-solid fa-trash table__trash"></i></td>
+                </tr>
+
+                <tr>
+                    <td><img src="../Media/img/Product/anh-5-1.jpg" alt="" class="table__img"></td>
+                    <td><h3 class="table__title">One Piece</h3></td>
+                    <td><span class="table__price">100.000Đ</span></td>
+                    <td><input type="number" value="1" class="quantity"></td>
+                    <td><span class="table__subtotal">100.000Đ</span></td>
+                    <td><i class="fa-solid fa-trash table__trash"></i></td>
+                </tr>
+
+                <tr>
+                    <td><img src="../Media/img/Product/anh-6-1.jpg" alt="" class="table__img"></td>
+                    <td><h3 class="table__title">Naruto</h3></td>
+                    <td><span class="table__price">100.000Đ</span></td>
+                    <td><input type="number" value="1" class="quantity"></td>
+                    <td><span class="table__subtotal">100.000Đ</span></td>
+                    <td><i class="fa-solid fa-trash table__trash"></i></td>
+                </tr>
+            </table>
+
+        </div>
+
+        <div class="cart__actions">
+            <a href="#" class="btn flex btn--md">
+                <i class="fa-solid fa-shuffle"></i> Cập Nhật 
+            </a>
+
+            <a href="#" class="btn flex btn--md">
+                <i class="fa-solid fa-basket-shopping"></i> Mua Ngay
+            </a>
+        </div>
+
+        <div class="divider">
+            <i class="fa-solid fa-book"></i>
+        </div>
+
+        <div class="cart__group grid">
+            <div>
+                <div class="cart__shipping">
+                    <h3 class="section__title">Phí Vận Chuyển</h3>
+                    <form action="" class="form grid">
+                        <input type="text" placeholder="Quốc Gia" 
+                        class="form__input">
+
+                        <div class="form__group grid">
+
+                            <input type="text" placeholder="Tỉnh / Thành Phố" 
+                            class="form__input">
+
+                            <input type="text" placeholder="Mã Bưu Điện Thành Phố" 
+                            class="form__input">
+
+                        </div>
+
+                        <div class="form__btn">
+                            <button class="btn flex btn--sm">
+                                <i class="fa-solid fa-shuffle"></i> Cập Nhật
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+
+                <div class="cart__coupon">
+                    <h3 class="section__title">Áp Dụng Phiếu Giảm Giá</h3>
+                    <form action="" class="coupon__form form grid">
+                        <div class="form__group grid">
+                            <input type="text" 
+                            class="form__input" 
+                            placeholder="Nhập Mã Giảm Giá">
+
+                             <div class="form__btn">
+                                <button class="btn flex btn--sm">
+                                    <i class="fa-solid fa-tag"></i> Sử Dụng
+                                </button>
+                             </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="cart__total">
+                <h3 class="section__title">Tổng Thanh Toán</h3>
+
+                <table class="cart__total-table">
+                    <tr>
+                        <td><span class="cart__tptal-title">Thành Tiền</span></td>
+                        <td><span class="cart__tptal-price">400.000Đ</span></td>
+                    </tr>
+
+                    <tr>
+                        <td><span class="cart__tptal-title">Phí Vận Chuyển</span></td>
+                        <td><span class="cart__tptal-price">50.000Đ</span></td>
+                    </tr>
+
+                    <tr>
+                        <td><span class="cart__tptal-title">Tổng</span></td>
+                        <td><span class="cart__tptal-price">450.000Đ</span></td>
+                    </tr>
+                </table>
+
+                <a href="../Templates/checkout.html" class="btn flex btn--md">
+                    <i class="fa-solid fa-cash-register"></i> Thanh Toán
+                </a>
+            </div>
+        </div>
+      </section>
+
+      <!--=============== NEWSLETTER ===============-->
+      <section class="newsletter section">
+        <div class="newsletter__container container grid">
+            <h3 class="newsletter__title flex">
+                <img src="../Media/img/icon-email.svg" alt="" 
+                class="newsletter__icon">
+                Đăng kí ngay để nhận email 
+            </h3>
+
+            <p class="newsletter__description">...và phiếu giảm giá 575.000Đ khi mua hàng</p>
+
+            <form action="" class="newsletter__form">
+                <input type="text" 
+                placeholder="Nhập email của bạn" 
+                class="newsletter__input">
+                <button type="submit" class="newsletter__btn">Subscribe</button>
+            </form>
+        </div>
+      </section>
+    </main>
+
+    <!--=============== FOOTER ===============-->
+    <footer class="footer container">
+        <div class="footer__container grid">
+            <div class="footer__container">
+                <a href="../index.html" class="footer__logo">
+                    <img src="../Media/img/Logo/logo.png" alt="" class="footer__logo-img">
+                </a>
+
+                <h4 class="footer__subtitle">Contact</h4>
+
+                <p class="footer__description">
+                    <span>Địa chỉ:</span> 331 QL1A, An Phú Đông, Quận 12, Thành phố Hồ Chí Minh
+                </p>
+
+                <p class="footer__description">
+                    <span>Điện Thoại:</span> (+84) - 123 456 789
+                </p>
+
+                <p class="footer__description">
+                    <span>Open</span> 8:00 - 22:00,Thứ hai - Chủ Nhật
+                </p>
+
+                <div class="footer__social">
+                    <h4 class="footer__subtitle">
+                        Theo dõi tôi
+                    </h4>
+                    <div class="footer__social-links flex">
+                        <a href="">
+                            <img src="../Media/img/icon-facebook.svg" alt=""
+                            class="footer__social-icon">
+                        </a>
+
+                        <a href="">
+                            <img src="../Media/img/icon-twitter.svg" alt=""
+                            class="footer__social-icon">
+                        </a>
+
+                        <a href="">
+                            <img src="../Media/img/icon-instagram.svg" alt=""
+                            class="footer__social-icon">
+                        </a>
+
+                        <a href="">
+                            <img src="../Media/img/icon-youtube.svg" alt=""
+                            class="footer__social-icon">
+                        </a>
+
+                        <a href="">
+                            <img src="../Media/img/icon-facebook.svg" alt=""
+                            class="footer__social-icon">
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__container">
+                <h3 class="footer__title">Help</h3>
+                <ul class="footer__links">
+                    <li><a href="" class="footer__link">About Us</a></li>
+                    <li><a href="" class="footer__link">Delivery Information</a></li>
+                    <li><a href="" class="footer__link">Privacy Policy</a></li>
+                    <li><a href="" class="footer__link">Terms & Conditions</a></li>
+                    <li><a href="" class="footer__link">Your problems</a></li>
+                    <li><a href="" class="footer__link">Support Center</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__container">
+                <h3 class="footer__title">My Account</h3>
+                <ul class="footer__links">
+                    <li><a href="" class="footer__link">Sign In</a></li>
+                    <li><a href="" class="footer__link">View Cart</a></li>
+                    <li><a href="" class="footer__link">My Wishlist</a></li>
+                    <li><a href="" class="footer__link">Track My Order</a></li>
+                    <li><a href="" class="footer__link">Order</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__container">
+                <h3 class="footer__title">Pay Application at</h3>
+
+                <img src="../Media/img/thanhtoan.jpg" 
+                alt="" 
+                class="payment__img">
+            </div>
+
+        </div>
+        <div class="footer__bottom">
+            <p class="copyright">Copyright&copy;By Nguyễn Nhật Huy, MSSV: 2200006158, Lớp: 22DKTPM1B 2023</p>
+            <span class="designer">Copyright&copy;By Thiết kế giao diện phía người dùng cho website bán sách 2023</span>
+        </div>
+    </footer>
+
+    <!--=============== SWIPER JS ===============-->
+    <script src="../Libraries/swiper-10.2.0/package/swiper-bundle.min.js"></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src=""></script>
+  </body>
+</html>
